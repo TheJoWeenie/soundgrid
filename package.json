@@ -1,0 +1,16 @@
+{
+  "name": "soundgrid",
+  "private": true,
+  "version": "8.0.0",
+  "type": "module",
+  "description": "SoundGrid — streetwear beatmaking studio and FL-style web DAW",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 4173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7"
+  }
+}
